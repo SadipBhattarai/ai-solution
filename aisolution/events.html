@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AI Solution — Events</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/events.css">
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span>AI Solution</a>
+    <nav class="links" aria-label="Primary">
+      <a href="solutions.html">Solutions</a>
+      <a href="projects.html">Projects</a>
+      <a href="articles.html">Articles</a>
+      <a href="feedback.html">Feedback</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="events.html" style="color:#7c5cff">Events</a>
+      <a href="contact.html">Contact</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO WITH STRIP -->
+<section class="hero" id="hero">
+  <div class="hero-bg" id="heroBg" style="background-image:url('images/hero_fallback.jpg')"></div>
+  <div class="hero-grad"></div>
+
+  <div class="hero-inner">
+    <div class="title-wrap">
+      <div class="eyebrow">UPCOMING · EVENTS</div>
+      <h1 id="heroTitle">What’s Next</h1>
+      <p class="lead">Stay connected with AI Solution’s latest happenings. Swipe the cards or use the arrows to browse.</p>
+    </div>
+
+    <div class="strip">
+      <button class="arrow" id="prevBtn" aria-label="Previous">‹</button>
+      <div class="rail" id="rail" tabindex="0" aria-label="Events gallery"></div>
+      <button class="arrow" id="nextBtn" aria-label="Next">›</button>
+
+      <div class="controls">
+        <span class="dot" id="dot1" aria-current="true"></span>
+        <span class="dot" id="dot2"></span>
+        <span class="dot" id="dot3"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FULL EVENTS LIST -->
+<section class="section">
+  <div class="grid" id="eventsGrid"></div>
+</section>
+
+<footer>
+  © <span id="year"></span> AI Solution · All rights reserved.
+</footer>
+
+<script src="js/events.js">
+  
+</script>
+</body>
+</html>

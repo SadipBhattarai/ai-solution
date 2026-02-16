@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AI Solution — Gallery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/gallery.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span>AI Solution</a>
+    <nav class="links" aria-label="Primary">
+      <a href="solutions.html">Solutions</a>
+      <a href="projects.html">Projects</a>
+      <a href="articles.html">Articles</a>
+      <a href="feedback.html">Feedback</a>
+      <a href="gallery.html" style="color:#7c5cff">Gallery</a>
+      <a href="events.html">Events</a>
+      <a href="contact.html">Contact</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="hero">
+  <!-- Full-bleed hero image (replaced by JS with first gallery image) -->
+  <div class="hero-bg" id="heroBg" style="background-image:url('images/gallery1.jpg')"></div>
+  <div class="hero-grad"></div>
+
+  <div class="hero-inner">
+    <div class="title-wrap">
+      <div class="eyebrow">CURATED MOMENTS</div>
+      <h1>Event Gallery</h1>
+      <p class="lead">Memorable snapshots from events and projects. Swipe through the cards or use the arrows.</p>
+    </div>
+
+    <div class="strip">
+      <button class="arrow" id="prevBtn" aria-label="Previous">‹</button>
+      <div class="rail" id="rail" tabindex="0" aria-label="Gallery strip"></div>
+      <button class="arrow" id="nextBtn" aria-label="Next">›</button>
+      <div class="controls" aria-hidden="true">
+        <span class="dot" id="dot1" aria-current="true"></span>
+        <span class="dot" id="dot2"></span>
+        <span class="dot" id="dot3"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="grid" id="grid"></div>
+</section>
+
+<footer>
+  © <span id="year"></span> AI Solution · All rights reserved.
+</footer>
+
+<script src="js/gallery.js">
+ 
+</script>
+</body>
+</html>

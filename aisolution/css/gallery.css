@@ -1,0 +1,83 @@
+:root{
+    --text:#fff; --muted:#cfd5e0; --stroke:rgba(255,255,255,.18);
+    --chip:#ffffff; --chipText:#0b0b0d; --shadow:0 30px 80px rgba(0,0,0,.35);
+    --bg:#0b0b0d;
+  }
+  *{box-sizing:border-box}
+  body{margin:0; font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto; color:var(--text); background:var(--bg)}
+  a{color:inherit; text-decoration:none}
+
+  /* NAV */
+  .nav{
+    position:sticky; top:0; z-index:40; backdrop-filter:saturate(120%) blur(10px);
+    background:linear-gradient(to bottom, rgba(0,0,0,.65), rgba(0,0,0,.35));
+    border-bottom:1px solid rgba(255,255,255,.08);
+  }
+  .nav-inner{max-width:1200px; margin:0 auto; padding:0 16px; height:64px; display:flex; align-items:center; justify-content:space-between}
+  .brand{display:flex; align-items:center; gap:10px; font-weight:900}
+  .mark{width:28px; height:28px; border-radius:8px; background:
+        conic-gradient(from 180deg at 50% 50%, #8fe3ff, #7c5cff, #8fe3ff);
+        box-shadow:0 0 24px rgba(140,220,255,.35), inset 0 0 24px rgba(124,92,255,.25)}
+  .links{display:flex; gap:16px; color:#b6bcc8; font-weight:600; flex-wrap:wrap}
+  .links a:hover{color:#fff}
+
+  /* HERO — full viewport height (minus sticky nav) */
+  .hero{
+    position:relative;
+    min-height:calc(100vh - 64px); /* fills screen under nav */
+    display:flex; align-items:flex-end; overflow:hidden;
+  }
+  .hero-bg{
+    position:absolute; inset:0;
+    background-size:cover; background-position:center center; background-repeat:no-repeat;
+    transform:scale(1.02);
+    filter:contrast(1.05) saturate(1.05) brightness(.9);
+  }
+  .hero-grad{position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,.18) 0%, rgba(0,0,0,.5) 45%, rgba(0,0,0,.8) 92%)}
+
+  .hero-inner{
+    position:relative; z-index:1; width:100%; max-width:1200px; margin:0 auto;
+    padding:0 16px 12px; display:grid; grid-template-columns:1.05fr 1.35fr; gap:20px;
+  }
+  @media(max-width:900px){ .hero-inner{grid-template-columns:1fr} }
+
+  .title-wrap{align-self:end; padding:0 0 8px}
+  .eyebrow{letter-spacing:.35em; font-size:12px; opacity:.9}
+  h1{font-size:clamp(36px,7vw,82px); line-height:1.02; margin:.15em 0 .25em; text-shadow:0 2px 0 rgba(0,0,0,.25)}
+  .lead{max-width:560px; color:var(--muted); font-weight:600}
+
+  /* Gallery strip (tight) */
+  .strip{position:relative; display:flex; align-items:center; gap:10px; padding:6px 14px 14px; overflow:hidden}
+  .rail{display:flex; gap:10px; overflow-x:auto; scroll-snap-type:x mandatory; padding-bottom:8px; scroll-behavior:smooth}
+  .rail::-webkit-scrollbar{display:none}
+
+  .card{
+    position:relative; min-width:210px; max-width:230px; height:340px; border-radius:18px; overflow:hidden;
+    background:rgba(255,255,255,.06); backdrop-filter:blur(6px); border:1px solid var(--stroke);
+    box-shadow:var(--shadow); scroll-snap-align:center; transition:transform .25s ease;
+  }
+  .card:hover{transform:translateY(-3px)}
+  .card img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover}
+  .shade{position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,.10), rgba(0,0,0,.6) 70%)}
+  .chip{position:absolute; left:10px; bottom:50px; display:inline-flex; gap:8px; align-items:center; background:var(--chip); color:var(--chipText); padding:7px 10px; border-radius:999px; font-weight:800; font-size:11px}
+  .cap{position:absolute; left:10px; bottom:12px; color:#f3f6ff; font-weight:900; letter-spacing:.02em}
+
+  .arrow{width:34px;height:34px;border-radius:999px;background:rgba(255,255,255,.15); display:grid;place-items:center;
+         border:1px solid rgba(255,255,255,.4); cursor:pointer; color:#fff; user-select:none}
+  .arrow:hover{background:rgba(255,255,255,.25)}
+  .controls{display:flex; align-items:center; gap:8px; position:absolute; left:50%; transform:translateX(-50%); bottom:12px; z-index:2}
+  .dot{width:8px; height:8px; border-radius:999px; background:rgba(255,255,255,.35); border:1px solid rgba(255,255,255,.5); cursor:pointer}
+  .dot[aria-current="true"]{background:#fff}
+
+  /* BELOW-HERO GRID — minimal margins/gaps */
+  .section{max-width:1280px; margin:10px auto 36px; padding:0 8px}
+  .grid{display:grid; gap:8px; grid-template-columns:repeat(12,1fr)}
+  .tile{
+    grid-column:span 12; border-radius:12px; overflow:hidden;
+    border:1px solid rgba(255,255,255,.08);
+  }
+  .tile img{width:100%; height:100%; object-fit:cover; display:block}
+  @media(min-width:700px){ .tile{grid-column:span 6} }
+  @media(min-width:1024px){ .tile{grid-column:span 4} }
+
+  footer{border-top:1px solid rgba(255,255,255,.08); color:#aab1be; text-align:center; padding:18px 0}

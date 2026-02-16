@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AI Solution — Feedback</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/feedback.css">
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>AI Solution</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="solutions.html">Solutions</a>
+      <a href="projects.html">Projects</a>
+      <a href="articles.html">Articles</a>
+      <a href="feedback.html" style="color:#7c5cff">Feedback</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="events.html">Events</a>
+      <a href="contact.html">Contact</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page">
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <div class="wrap">
+    <header class="header">
+      <div class="eyebrow">TESTIMONIALS</div>
+      <h1 class="heading">Trusted by Client, Backed by Results</h1>
+      <p class="sub">Only feedback that’s <strong>published by the admin</strong> appears here.</p>
+    </header>
+
+    <section class="section">
+      <div class="grid">
+        <!-- Testimonials -->
+        <div>
+          <div class="stage" id="stage" aria-live="polite">
+            <div id="emptyMsg" class="sub" style="text-align:center;display:none">No published feedback yet.</div>
+          </div>
+        </div>
+
+        <!-- Feedback form -->
+        <aside>
+          <div class="panel">
+            <h3>Share your experience</h3>
+            <small>Submissions are reviewed before being published.</small>
+
+            <form id="feedbackForm" novalidate>
+              <label for="f-name">Your Name</label>
+              <input id="f-name" name="name" type="text" required placeholder="e.g., Sadip Bhattarai"/>
+
+              <label for="f-email">Your Email</label>
+              <input id="f-email" name="email" type="email" required placeholder="you@example.com"/>
+
+              <div class="rating" id="ratingBar" aria-label="Rating (1 to 5 stars)"></div>
+              <input type="hidden" name="rating" id="ratingValue" required>
+
+              <label for="f-comment">Your Feedback</label>
+              <textarea id="f-comment" name="comment" required placeholder="Share details of your own experience at this place"></textarea>
+
+              <div class="actions">
+                <button type="submit" class="btn-primary" id="btnSubmit">Submit Feedback</button>
+              </div>
+
+              <div id="feedbackAlert" class="msg"></div>
+            </form>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </div>
+</div>
+
+<script src="js/feedback.js">
+
+</script>
+</body>
+</html>

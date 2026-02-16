@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AI Solution — Contact</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span>AI Solution</a>
+    <nav class="links" aria-label="Primary">
+      <a href="solutions.html">Solutions</a>
+      <a href="projects.html">Projects</a>
+      <a href="articles.html">Articles</a>
+      <a href="feedback.html">Feedback</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="events.html">Events</a>
+      <a href="contact.html" style="color:#7c5cff">Contact</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </div>
+</header>
+
+<main class="section">
+  <div class="sheet">
+    <div class="grid">
+      <aside class="left">
+        <div class="eyebrow">GET IN TOUCH</div>
+        <h1>Let’s get in touch</h1>
+        <p class="lead">Tell us about your project. We’ll reply within one business day.</p>
+
+        <div class="info">
+          <div><div class="label">Phone</div>+(2) 578-365-379</div>
+          <div><div class="label">Email</div>hello@aisolution.com</div>
+          <div><div class="label">Office</div>230 Norman Street, New York, NY 11222</div>
+        </div>
+      </aside>
+
+      <section class="right">
+        <!-- EXACT FIELDS & LABELS -->
+        <form id="contactForm" method="POST">
+          <div class="fields">
+            <div>
+              <label for="name">Full Name</label>
+              <input id="name" name="name" type="text" required />
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required />
+            </div>
+            <div>
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="text" required />
+            </div>
+            <div>
+              <label for="company">Company</label>
+              <input id="company" name="company" type="text" />
+            </div>
+            <div>
+              <label for="country">Country</label>
+              <input id="country" name="country" type="text" />
+            </div>
+            <div>
+              <label for="jobTitle">Job Title</label>
+              <input id="jobTitle" name="jobTitle" type="text" required />
+            </div>
+            <div class="full">
+              <label for="jobDetails">Job Details</label>
+              <textarea id="jobDetails" name="jobDetails" required></textarea>
+            </div>
+          </div>
+
+          <button class="btn" type="submit">Submit Inquiry</button>
+          <div id="formMessage"></div>
+        </form>
+      </section>
+    </div>
+  </div>
+</main>
+
+<!-- FULL-WIDTH DARK MAP (TOP FADE ADDED) -->
+<section class="map-full">
+  <iframe
+    class="map-iframe"
+    loading="lazy"
+    src="https://www.google.com/maps?q=230+Norman+Street,+New+York,+NY+11222&output=embed">
+  </iframe>
+  <div class="map-fade" aria-hidden="true"></div>
+</section>
+
+<footer>
+  © <span id="year"></span> AI Solution · All rights reserved.
+</footer>
+
+<script src="js/contact.js">
+  
+</script>
+</body>
+</html>

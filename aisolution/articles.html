@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AI Solution — Articles</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/articles.css">
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>AI Solution</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a href="solutions.html">Solutions</a>
+      <a href="projects.html">Projects</a>
+      <a href="articles.html" style="color:#7c5cff">Articles</a>
+      <a href="feedback.html">Feedback</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="events.html">Events</a>
+      <a href="contact.html">Contact</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="container">
+    <h1>Latest Articles</h1>
+    <p>Insights on automation, security, and building calm, intelligent products.</p>
+  </div>
+</section>
+
+<!-- ARTICLES GRID -->
+<section class="container section">
+  <div class="grid">
+    <!-- Article 1 -->
+    <article class="card">
+      <div class="thumb">
+        <img src="images/article1.jpg" alt="AI Trends">
+      </div>
+      <div class="body">
+        <div class="row">
+          <h3 class="title">Top 5 AI Innovations to Watch in 2025</h3>
+          <span class="meta">Jan 5, 2025 · Admin</span>
+        </div>
+        <div class="tags"><span class="tag">AI Trends</span><span class="tag">Roadmap</span></div>
+        <p class="desc">From agentic workflows to small-but-smart models, here’s what will actually matter in production.</p>
+        <a class="cta" href="#">Read More →</a>
+      </div>
+    </article>
+
+    <!-- Article 2 -->
+    <article class="card">
+      <div class="thumb">
+        <img src="images/article2.jpg" alt="Workplace AI">
+      </div>
+      <div class="body">
+        <div class="row">
+          <h3 class="title">How AI is Transforming the Workplace</h3>
+          <span class="meta">Jan 20, 2025 · Sarah K.</span>
+        </div>
+        <div class="tags"><span class="tag">Workflows</span><span class="tag">Productivity</span></div>
+        <p class="desc">Pragmatic ways teams deploy assistants, automate routine ops, and keep humans in the loop.</p>
+        <a class="cta" href="#">Read More →</a>
+      </div>
+    </article>
+
+    <!-- Article 3 -->
+    <article class="card">
+      <div class="thumb">
+        <img src="images/article3.jpg" alt="AI Security">
+      </div>
+      <div class="body">
+        <div class="row">
+          <h3 class="title">AI in Cybersecurity: Opportunities & Risks</h3>
+          <span class="meta">Feb 2, 2025 · John D.</span>
+        </div>
+        <div class="tags"><span class="tag">Security</span><span class="tag">Governance</span></div>
+        <p class="desc">Model-powered detection is rising—but so are attack surfaces. Here’s how to stay ahead.</p>
+        <a class="cta" href="#">Read More →</a>
+      </div>
+    </article>
+
+    <!-- Article 4 -->
+    <article class="card">
+      <div class="thumb">
+        <img src="images/article4.jpg" alt="MLOps">
+      </div>
+      <div class="body">
+        <div class="row">
+          <h3 class="title">MLOps in Practice: From Notebook to Prod</h3>
+          <span class="meta">Feb 12, 2025 · Priya S.</span>
+        </div>
+        <div class="tags"><span class="tag">MLOps</span><span class="tag">Monitoring</span></div>
+        <p class="desc">Ship faster with evals, feature stores, and rollback plans that keep incidents boring.</p>
+        <a class="cta" href="#">Read More →</a>
+      </div>
+    </article>
+
+    <!-- Article 5 -->
+    <article class="card">
+      <div class="thumb">
+        <img src="images/article5.jpg" alt="LLM Patterns">
+      </div>
+      <div class="body">
+        <div class="row">
+          <h3 class="title">LLM Design Patterns that Scale</h3>
+          <span class="meta">Mar 1, 2025 · Team</span>
+        </div>
+        <div class="tags"><span class="tag">LLM</span><span class="tag">Architecture</span></div>
+        <p class="desc">Retrieval, tools, and memory—when to use them, and how to keep latencies predictable.</p>
+        <a class="cta" href="#">Read More →</a>
+      </div>
+    </article>
+
+    <!-- Article 6 -->
+    <article class="card">
+      <div class="thumb">
+        <img src="images/article6.jpg" alt="Ethics">
+      </div>
+      <div class="body">
+        <div class="row">
+          <h3 class="title">Ethical AI: Practical Guardrails</h3>
+          <span class="meta">Mar 10, 2025 · Guest</span>
+        </div>
+        <div class="tags"><span class="tag">Policy</span><span class="tag">Responsible AI</span></div>
+        <p class="desc">Safety isn’t a feature—it's a system. Concrete steps to make it real in your stack.</p>
+        <a class="cta" href="#">Read More →</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<footer>
+  © <span id="year"></span> AI Solution. All rights reserved.
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

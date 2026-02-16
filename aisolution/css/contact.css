@@ -1,0 +1,90 @@
+:root{
+    --bg:#0b0b0d; --text:#e7e9ea; --muted:#a3a9b4; --stroke:#1b1d25;
+    --panel:#111218; --panel2:#0e0f14; --brand:#88e5ff; --brand2:#7c5cff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0; font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto; color:var(--text); background:var(--bg)}
+  a{color:inherit; text-decoration:none}
+
+  /* NAV */
+  .nav{
+    position:sticky; top:0; z-index:50; backdrop-filter:saturate(120%) blur(10px);
+    background:linear-gradient(to bottom, rgba(11,11,13,.90), rgba(11,11,13,.60));
+    border-bottom:1px solid var(--stroke);
+  }
+  .nav-inner{max-width:1200px; margin:0 auto; padding:0 20px; height:64px;
+             display:flex; align-items:center; justify-content:space-between}
+  .brand{display:flex; align-items:center; gap:10px; font-weight:900}
+  .mark{width:28px;height:28px;border-radius:8px;
+        background:conic-gradient(from 180deg,#88e5ff,#7c5cff,#88e5ff)}
+  .links{display:flex; gap:16px; color:#b8c0cc; font-weight:600}
+  .links a:hover{color:#fff}
+
+  /* Contact section (touches the map) */
+  .section{max-width:1200px; margin:28px auto 0; padding:0 20px 0}
+  .sheet{
+    background:linear-gradient(180deg,var(--panel),var(--panel2));
+    border:1px solid var(--stroke); border-radius:16px; overflow:hidden;
+    box-shadow:0 30px 80px rgba(0,0,0,.35);
+  }
+  .grid{display:grid; grid-template-columns:1.05fr 1.35fr}
+  @media(max-width:900px){ .grid{grid-template-columns:1fr} }
+
+  .left{padding:48px 38px; border-right:1px solid var(--stroke)}
+  @media(max-width:900px){ .left{border-right:none; border-bottom:1px solid var(--stroke)} }
+  .eyebrow{letter-spacing:.35em; color:#c3c9d6; font-size:12px}
+  h1{margin:10px 0 8px; font-size:clamp(36px,7vw,76px); line-height:1; font-weight:900}
+  .lead{color:var(--muted); font-weight:600; margin:0 0 20px}
+  .info{display:grid; gap:10px}
+  .label{color:#96a0af; font-size:12px; text-transform:uppercase; letter-spacing:.06em}
+
+  .right{padding:26px 28px}
+  .fields{display:grid; gap:12px; grid-template-columns:1fr 1fr}
+  .full{grid-column:1/-1}
+  @media(max-width:700px){ .fields{grid-template-columns:1fr} }
+  label{font-size:12px; color:#aab2be; text-transform:uppercase; letter-spacing:.05em}
+  input, textarea{
+    width:100%; color:#fff; background:#0f1117; border:1px solid var(--stroke);
+    border-radius:10px; padding:12px; outline:none; transition:border-color .2s, box-shadow .2s;
+  }
+  input:focus, textarea:focus{border-color:#2a3141; box-shadow:0 0 0 3px rgba(136,229,255,.12)}
+  textarea{min-height:120px; resize:vertical}
+
+  .btn{
+    width:100%; margin-top:8px; border:none; border-radius:12px; padding:14px 16px; cursor:pointer;
+    font-weight:900; letter-spacing:.02em; color:#0b0b0d;
+    background:linear-gradient(135deg,var(--brand),var(--brand2));
+    box-shadow:0 10px 30px rgba(124,92,255,.25), inset 0 0 24px rgba(255,255,255,.06);
+    transition:filter .2s, transform .05s;
+  }
+  .btn:hover{filter:brightness(.98)} .btn:active{transform:translateY(1px)}
+  .alert{margin-top:12px; padding:10px 12px; border-radius:8px}
+  .alert-success{background:#0f2b14; color:#b5f7c8; border:1px solid #1f6a32}
+  .alert-danger{background:#2b1212; color:#f3b7b7; border:1px solid #6a1f1f}
+
+  /* FULL-BLEED DARK MAP (edge-to-edge, black style) */
+  .map-full{
+    position:relative;
+    width:100vw; margin-left:calc(50% - 50vw); /* break out of container */
+    border-top:1px solid var(--stroke);
+  }
+  .map-iframe{
+    display:block; width:100%; height:520px; border:0;
+    /* BLACK/DARK MAP LOOK */
+    filter:grayscale(1) invert(1) brightness(.88) contrast(1.05) saturate(.75);
+  }
+  /* Top fade into page background */
+  .map-fade{
+    position:absolute; left:0; right:0; top:0; height:140px; pointer-events:none;
+    background:linear-gradient(to bottom, var(--bg) 0%, rgba(11,11,13,0.75) 35%, rgba(11,11,13,0.0) 100%);
+  }
+  /* Optional vignette to blend edges */
+  .map-full::after{
+    content:""; position:absolute; inset:0;
+    background:radial-gradient(1200px 320px at 50% 0%, rgba(0,0,0,.28), transparent 60%);
+    pointer-events:none;
+  }
+
+  @media(min-width:1200px){ .map-iframe{height:600px} }
+
+  footer{border-top:1px solid var(--stroke); color:#8b92a0; text-align:center; padding:20px}

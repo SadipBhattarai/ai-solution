@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AI Solution — Admin (2FA)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><span class="brand-mark"></span><span>AI Solution</span></a>
+    
+  </div>
+</header>
+
+<main>
+  <!-- AUTH SPLIT -->
+  <section id="authWrap" class="auth">
+    <!-- Sign in -->
+    <div class="signin" id="loginBox">
+      <h2>Login</h2>
+
+      <label class="label" for="adminEmail">Email Address</label>
+      <input class="input mb-2" id="adminEmail" type="email" placeholder="you@company.com" required>
+
+      <label class="label" for="adminPassword">Password</label>
+      <input class="input" id="adminPassword" type="password" placeholder="••••••••" required>
+
+      <div class="form-check my-3">
+        <input class="form-check-input" type="checkbox" id="remember"><label class="form-check-label" for="remember">Remember me</label>
+      </div>
+
+      <button class="btn-black" id="loginBtn">Login</button>
+      <div id="loginMessage" class="mt-3"></div>
+      <p style="text-align: center;" class="hint mt-3 mb-0">Login to Admin Panel.</p>
+    </div>
+
+    <!-- Verify OTP -->
+    <div class="otp" id="otpBox">
+      <h2>Verify OTP</h2>
+      <p class="hint">We’ve sent a 6-digit code to <strong id="otpEmailText"></strong>. Paste or type the code below.</p>
+
+      <!-- hidden field to allow full code paste / mobile autofill -->
+      <input id="otpFull" type="text" inputmode="numeric" autocomplete="one-time-code"
+             aria-hidden="true"
+             style="position:absolute;opacity:0;pointer-events:none;height:0;width:0;border:0;padding:0" />
+
+      <div class="otp-grid" id="otpGrid" aria-label="Enter 6 digit code">
+        <input maxlength="1" class="otp-code" inputmode="numeric">
+        <input maxlength="1" class="otp-code" inputmode="numeric">
+        <input maxlength="1" class="otp-code" inputmode="numeric">
+        <input maxlength="1" class="otp-code" inputmode="numeric">
+        <input maxlength="1" class="otp-code" inputmode="numeric">
+        <input maxlength="1" class="otp-code" inputmode="numeric">
+      </div>#Sadip@123
+
+      <div class="otp-actions">
+        <button class="btn-black" id="verifyBtn">Verify</button>
+        <button class="link" id="resendBtn" disabled>Resend in <span id="resendCountdown">30</span>s</button>
+      </div>
+      <div id="otpMessage" class="mt-3"></div>
+    </div>
+
+    <!-- Right panel -->
+    <aside class="showcase">
+      <div class="logoA">A</div>
+      <div class="welcome">
+        <small style="color:#c6cad6">AI Solution</small>
+        <h3>Welcome to AI Solution</h3>
+        <p>Build organized, well-coded dashboards with rich modules.</p>
+        <p style="color:#aeb4c1">More than 17k people joined us — it’s your turn.</p>
+      </div>
+      <div class="bubble">
+        <strong>Get your right job and right place — apply now</strong>
+        <p style="margin:6px 0 0; color:#cfd3de">Be among the first to try the fastest way to run a business.</p>
+        <div class="avatars">
+          <img src="https://i.pravatar.cc/28?img=12" alt="">
+          <img src="https://i.pravatar.cc/28?img=32" alt="">
+          <img src="https://i.pravatar.cc/28?img=48" alt="">
+          <img src="https://i.pravatar.cc/28?img=67" alt="">
+        </div>
+      </div>
+    </aside>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> AI Solution. All rights reserved.</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/admin.js">
+  
+</script>
+</body>
+</html>
